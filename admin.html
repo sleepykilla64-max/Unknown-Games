@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - Unknown Games</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="admin-page">
+    <header>
+        <nav class="navbar">
+            <div class="nav-brand">
+                <h1>Admin Panel</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#" id="adminLogoutBtn">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="admin-content">
+        <div class="admin-container">
+            <div class="admin-tabs">
+                <button class="tab-btn active" data-tab="pending">Pending Users</button>
+                <button class="tab-btn" data-tab="all">All Users</button>
+            </div>
+
+            <div class="tab-content active" id="pendingTab">
+                <h2>Pending User Approvals</h2>
+                <div class="user-list" id="pendingUsersList">
+                    <p class="empty-message">No pending users</p>
+                </div>
+            </div>
+
+            <div class="tab-content" id="allTab">
+                <h2>All Users</h2>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="active">Active</button>
+                    <button class="filter-btn" data-filter="suspended">Suspended</button>
+                    <button class="filter-btn" data-filter="banned">Banned</button>
+                </div>
+                <div class="user-list" id="allUsersList">
+                    <p class="empty-message">No users yet</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="setPinModal" class="admin-modal">
+        <div class="admin-modal-content">
+            <h3>Set PIN for User</h3>
+            <p>Username: <strong id="modalUsername"></strong></p>
+            <form id="setPinForm">
+                <div class="form-group">
+                    <label for="newPin">Enter PIN (4-6 digits)</label>
+                    <input type="password" id="newPin" pattern="[0-9]{4,6}" maxlength="6" required>
+                </div>
+                <div class="modal-buttons">
+                    <button type="submit" class="btn btn-primary">Approve & Set PIN</button>
+                    <button type="button" class="btn btn-secondary" id="cancelPinBtn">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>

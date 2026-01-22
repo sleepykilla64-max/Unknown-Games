@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Math Help</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-brand">
+                <h1>Math Help</h1>
+            </div>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="signup.html" class="active">Sign Up</a></li>
+                <li><a href="index.html#features">Features</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="signup-section">
+            <div class="signup-container">
+                <h2>Request Account Access</h2>
+                <p class="signup-intro" id="signupIntro">Enter a username to request access to Unknown Games.</p>
+                
+                <form id="signupForm" class="signup-form" novalidate>
+                    <div class="form-group">
+                        <label for="signupUsername">Username *</label>
+                        <input type="text" id="signupUsername" name="username" required>
+                        <span class="error-message" id="signupUsernameError"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-submit">Request Access</button>
+                </form>
+
+                <div id="pendingMessage" class="pending-message">
+                    <div class="pending-icon">⏳</div>
+                    <h3>Waiting for Approval</h3>
+                    <p>Your username <strong id="pendingUsername"></strong> is waiting for admin approval.</p>
+                    <p>Please check back later!</p>
+                    <button class="btn btn-secondary" onclick="window.location.href='index.html'">Return to Home</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <p>&copy; 2026 Math Help Program. All rights reserved.</p>
+            <p>Contact: help@mathhelp.edu | (555) 123-4567</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

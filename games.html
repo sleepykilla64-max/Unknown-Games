@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unknown Games</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="games-page">
+    <header>
+        <nav class="navbar">
+            <div class="nav-brand">
+                <h1>Unknown Games</h1>
+            </div>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#" id="logoutBtn">Sign Out</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="games-content">
+        <div class="games-container">
+            <h2>Select a Game</h2>
+            <div class="games-grid" id="gamesGrid">
+                <button class="game-button" data-game="game1.html">
+                    <span class="game-icon">🎮</span>
+                    <span class="game-title">Game 1</span>
+                </button>
+                <button class="game-button" data-game="game2.html">
+                    <span class="game-icon">🎯</span>
+                    <span class="game-title">Game 2</span>
+                </button>
+                <button class="game-button" data-game="game3.html">
+                    <span class="game-icon">🎲</span>
+                    <span class="game-title">Game 3</span>
+                </button>
+                <button class="game-button" data-game="game4.html">
+                    <span class="game-icon">🏆</span>
+                    <span class="game-title">Game 4</span>
+                </button>
+                <button class="game-button" data-game="game5.html">
+                    <span class="game-icon">⚡</span>
+                    <span class="game-title">Game 5</span>
+                </button>
+                <button class="game-button" data-game="game6.html">
+                    <span class="game-icon">🔥</span>
+                    <span class="game-title">Game 6</span>
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <div id="gameModal" class="game-modal">
+        <div class="game-modal-content">
+            <div class="game-modal-header">
+                <button class="modal-btn" id="openNewPageBtn" title="Open in new page">
+                    <span>🔗</span> Open in New Page
+                </button>
+                <button class="modal-btn" id="fullscreenBtn" title="Fullscreen">
+                    <span>⛶</span> Fullscreen
+                </button>
+                <button class="modal-btn close-btn" id="closeModalBtn" title="Close">
+                    <span>✕</span> Close
+                </button>
+            </div>
+            <div class="game-modal-body">
+                <iframe id="gameFrame" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
